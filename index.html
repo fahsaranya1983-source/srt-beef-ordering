@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#281a16">
+<meta name="description" content="เลือกเนื้อจาก SRT Halal Butchery แล้วส่งรายการให้ร้านยืนยันทาง LINE">
+<title>เมนูสั่งเนื้อ | SRT Halal Butchery</title>
+<style>
+:root{color-scheme:light;--paper:#fcf7ee;--card:#fffdf8;--ink:#2f221e;--muted:#685a52;--line:#e7d9ca;--accent:#8e3328;--brown:#291d18;--green:#146743;--focus:#a75432}
+*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}button,select,input,textarea{font:inherit}button,a,select{touch-action:manipulation}button,select,input,textarea{border:1px solid var(--line);border-radius:.65rem;color:inherit}a{color:inherit}button{min-height:44px;cursor:pointer;background:var(--card);padding:.5rem .85rem}button:disabled{opacity:.55;cursor:not-allowed}:focus-visible{outline:3px solid var(--focus);outline-offset:2px}.wrap{max-width:1120px;margin:auto;padding-inline:clamp(1rem,4vw,2rem)}.hero{background:var(--brown);color:#fff7ec;border-bottom:4px solid #b7794a;padding-block:clamp(2.4rem,7vw,5rem);position:relative;isolation:isolate;overflow:hidden}.hero::after{content:"";position:absolute;z-index:-1;inset:-20% -15% -30% 50%;background:radial-gradient(ellipse at 60% 60%,#7b392b 0%,transparent 69%);opacity:.62;pointer-events:none}.brand{font-size:.82rem;font-weight:800;letter-spacing:.18em;color:#f3c39b;margin:0 0 .5rem}.hero h1{font-size:clamp(2rem,5.2vw,4rem);line-height:1.13;margin:0}.hero p:last-child{max-width:38rem;color:#ece0d3;margin:.8rem 0 0}.store{font-size:.88rem;color:#f3c39b;margin:1rem 0 0}.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(17rem,21rem);align-items:start;gap:1.25rem;padding-top:1.35rem;padding-bottom:3rem}.toolbar{display:flex;gap:.5rem;flex-wrap:wrap;margin:.8rem 0 1rem}.toolbar button{border-radius:999px;font-size:.88rem}.toolbar [aria-pressed=true]{background:var(--brown);color:#fff7ec;border-color:var(--brown)}h2{font-size:1.28rem;margin:.2rem 0 .4rem}.status,.subtle{color:var(--muted);font-size:.88rem}.status{min-height:1.5rem}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.85rem}.product,.cart,.empty{border:1px solid var(--line);border-radius:.9rem;background:var(--card);padding:1rem}.product{min-width:0;display:flex;flex-direction:column;gap:.62rem}.product h3{margin:0;font-size:1.04rem;overflow-wrap:anywhere}.product p{margin:0}.tag{color:var(--accent);font-weight:700;font-size:.77rem;letter-spacing:.02em}.money{font-weight:800;font-variant-numeric:tabular-nums}.inputs{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;margin-top:auto}.wide{grid-column:1/-1}label{display:grid;gap:.2rem;font-size:.87rem;font-weight:650}select,input,textarea{background:#fff;padding:.5rem;min-height:44px;width:100%;min-width:0}textarea{resize:vertical}.primary{background:var(--accent);color:white;border-color:var(--accent);font-weight:750}.cart{position:sticky;top:1rem}.cart h2{display:flex;justify-content:space-between;gap:.5rem}.badge{border-radius:999px;background:#f6e9dc;color:var(--accent);padding:.1rem .55rem;font-size:.87rem;min-width:2rem;text-align:center}.cart ul{list-style:none;padding:0;margin:.75rem 0}.cart li{display:flex;align-items:start;justify-content:space-between;gap:.5rem;border-bottom:1px solid var(--line);padding:.65rem 0}.cart li:last-child{border-bottom:none}.cart li p{margin:0;overflow-wrap:anywhere}.remove{min-height:34px;padding:.2rem .5rem;font-size:.8rem}.fulfillment,.actions{display:grid;gap:.65rem;margin:.8rem 0}.total{display:flex;justify-content:space-between;gap:.5rem;border-top:1px solid var(--line);padding-top:.75rem;margin-top:.75rem}.line{display:flex;align-items:center;justify-content:center;min-height:46px;background:var(--green);color:white;border-radius:.65rem;text-decoration:none;font-weight:800;text-align:center;padding:.45rem .6rem}.line[aria-disabled=true]{opacity:.55;pointer-events:none}.chat{font-size:.87rem;text-align:center;color:var(--green)}.notify{color:var(--green);min-height:1.45em;margin:.25rem 0;font-size:.88rem}.empty{grid-column:1/-1}.empty p{margin:.15rem 0 .75rem}.footer{border-top:1px solid var(--line);padding:1.4rem 0;color:var(--muted);font-size:.85rem}.cart-jump{display:none}.cart-jump:focus-visible{outline-color:#fff}
+@media(max-width:820px){.layout{grid-template-columns:minmax(0,1fr) minmax(16rem,18rem)}.grid{grid-template-columns:1fr}}
+@media(max-width:650px){.layout{grid-template-columns:1fr}.cart{position:static}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.product{padding:.8rem}.cart-jump{display:inline-flex;margin-top:.9rem;font-weight:700;color:#fff;min-height:44px;align-items:center;text-underline-offset:.25rem}}
+@media(max-width:405px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="hero">
+ <div class="wrap"><p class="brand">SRT HALAL BUTCHERY</p><h1>เลือกเนื้อสำหรับมื้อโปรด</h1>
+ <p>เลือกสินค้าและจำนวน แล้วส่งรายการให้ร้านยืนยันทาง LINE ยังไม่ต้องชำระเงินค่ะ</p>
+ <p class="store">The Glass Market Bangna · ห้อง MG5–MG6</p>
+ <a class="cart-jump" href="#cart">ไปที่ตะกร้า <span id="jump-count"></span></a></div>
+</header>
+<main class="wrap layout">
+ <section aria-labelledby="menu-title"><h2 id="menu-title">เมนูเนื้อ</h2>
+ <div class="toolbar" id="filters" aria-label="หมวดสินค้า"></div>
+ <p class="status" id="menu-status" role="status" aria-live="polite">กำลังโหลดรายการสินค้าค่ะ…</p>
+ <div class="grid" id="products" aria-busy="true"></div></section>
+ <section class="cart" id="cart" aria-labelledby="cart-title">
+  <h2 id="cart-title">ตะกร้าของคุณ <span class="badge" id="cart-count" aria-label="จำนวนรายการ">0</span></h2>
+  <p class="subtle" id="cart-empty">ยังไม่ได้เลือกสินค้าค่ะ</p><ul id="cart-items"></ul>
+  <form class="fulfillment" id="order-details">
+   <label>วิธีรับสินค้า<select id="method"><option value="pickup">รับที่ร้านบางนา</option><option value="local">จัดส่งด่วน กรุงเทพฯ–สมุทรปราการ</option><option value="cold">จัดส่งควบคุมอุณหภูมิ ต่างจังหวัด</option></select></label>
+  </form>
+  <p class="total"><span>ยอดสินค้าโดยประมาณ</span><strong class="money" id="cart-total">฿0</strong></p>
+  <p class="subtle">ยอดนี้ยังไม่รวมค่าส่ง ร้านจะยืนยันสต็อก น้ำหนักจริง และยอดชำระทาง LINE ค่ะ</p>
+  <div class="actions">
+   <a class="line" id="send-line" aria-disabled="true" aria-describedby="line-help">เปิด LINE พร้อมรายการ</a>
+   <p class="subtle" id="line-help">ตรวจรายการ แล้วกดส่งในแชตร้านอีกครั้ง</p>
+   <button id="copy-order" type="button" disabled>คัดลอกรายการ</button>
+   <a class="chat" href="https://line.me/R/ti/p/%40srthalalbutcher" target="_blank" rel="noopener noreferrer">เปิดแชตร้าน @srthalalbutcher</a>
+   <label id="manual-copy" hidden>คัดลอกข้อความนี้ไปวางในแชตร้าน<textarea id="copy-text" readonly rows="6"></textarea></label>
+  </div>
+  <p class="notify" id="cart-status" role="status" aria-live="polite"></p>
+ </section>
+</main>
+<footer class="footer"><div class="wrap">SRT Halal Butchery · The Glass Market Bangna · <a href="tel:0870054466">087-005-4466</a></div></footer>
+<script>
+'use strict';
+const FIREBASE = Object.freeze({projectId:'srt-beef-ordering'});
+const LINE_OA = '%40srthalalbutcher';
+const PRICE = new Intl.NumberFormat('th-TH',{style:'currency',currency:'THB',currencyDisplay:'narrowSymbol',maximumFractionDigits:2,minimumFractionDigits:0});
+const NUMBER = new Intl.NumberFormat('th-TH',{maximumFractionDigits:2});
+const CATEGORIES = [['steak','สเต๊ก'],['secondary','เนื้อส่วนรอง'],['sliced','เนื้อสไลด์'],['soup','ต้มซุปและตุ๋น'],['minced','เนื้อบด'],['dried','เนื้อแดดเดียว'],['other','อื่น ๆ']];
+const PACK_BY_ID = {round_cube:['300g'],tenderloin_cube:['300g']};
+const $ = id => document.getElementById(id);
+const ui = {filters:$('filters'),grid:$('products'),menuStatus:$('menu-status'),empty:$('cart-empty'),items:$('cart-items'),count:$('cart-count'),jump:$('jump-count'),total:$('cart-total'),method:$('method'),send:$('send-line'),copy:$('copy-order'),manual:$('manual-copy'),manualText:$('copy-text'),cartStatus:$('cart-status')};
+let products = [], cart = new Map(), active = 'all', loaded = false;
+function node(tag,text,cls){const el=document.createElement(tag);if(text!==undefined)el.textContent=text;if(cls)el.className=cls;return el;}
+function arrayValues(f,key,type){return (f[key]?.arrayValue?.values || []).map(v=>v[type]);}
+function unique(values){return [...new Set(values)];}
+function category(raw){if(/^Steak$/i.test(raw))return 'steak';if(/Secondary/i.test(raw))return 'secondary';if(/Sliced/i.test(raw))return 'sliced';if(/Soup|Stew/i.test(raw))return 'soup';if(/Minced/i.test(raw))return 'minced';if(/Sun.Dried/i.test(raw))return 'dried';return 'other';}
+function packLabel(p){const match=String(p).trim().match(/^(\d+(?:\.\d+)?)\s*(kg|g)\.?$/i);return match?NUMBER.format(Number(match[1]))+(match[2].toLowerCase()==='kg'?' กก.':' กรัม'):String(p);}
+function sizeLabel(v){const s=String(v).trim();const inch=s.match(/^(\d+(?:\.\d+)?)\s*(?:"|inch(?:es)?|นิ้ว)$/i);if(inch)return inch[1]+' นิ้ว';const cm=s.match(/^(\d+(?:\.\d+)?)\s*(?:cm\.?|ซม\.?)$/i);return cm?cm[1]+' ซม.':s;}
+function normalize(doc){
+ const id=String(doc.name||'').split('/').pop().trim();
+ const f=Object.fromEntries(Object.entries(doc.fields||{}).map(([key,value])=>[key.trim(),value]));
+ const legacyFlank=id==='flank'&&f['Flank Steak']?.stringValue==='Secondary Cuts';
+ const name=(f.name?.stringValue||(legacyFlank?'Flank Steak (แฟลงก์)':'')).trim(), cat=category((f.category?.stringValue||f.Category?.stringValue||(legacyFlank?'Secondary Cuts':'')).trim());
+ const prices=unique(arrayValues(f,'prices','integerValue').filter(v=>v!==undefined).map(Number).filter(v=>Number.isSafeInteger(v)&&v>0));
+ const thickness=unique(arrayValues(f,f.thicknesses?'thicknesses':'thickness','stringValue').filter(v=>typeof v==='string'&&v.trim()).map(sizeLabel));
+ let pack=unique(arrayValues(f,'packSizes','stringValue').filter(v=>typeof v==='string'&&v.trim()).map(v=>v.trim()));
+ if(!pack.length&&PACK_BY_ID[id])pack=PACK_BY_ID[id];
+ return id&&name&&prices.length?{id,name,cat,prices,thickness,pack,paired:id==='prime_rib'&&prices.join(',')==='1800,1950,2250'&&thickness.join(',')==='1 นิ้ว,1.5 นิ้ว,2 นิ้ว',available:f.available?.booleanValue===true}:null;
+}
+async function loadProducts(){
+ ui.grid.setAttribute('aria-busy','true');ui.menuStatus.textContent='กำลังโหลดรายการสินค้าค่ะ…';ui.grid.replaceChildren();
+ try{
+  const docs=[];let token=''; const seen=new Set();
+  do{
+   const url=new URL('https://firestore.googleapis.com/v1/projects/'+encodeURIComponent(FIREBASE.projectId)+'/databases/(default)/documents/products');
+   url.searchParams.set('pageSize','100');if(token)url.searchParams.set('pageToken',token);
+   const response=await fetch(url,{cache:'no-store',credentials:'omit',signal:AbortSignal.timeout(10000)});
+   if(!response.ok)throw new Error('Catalog unavailable');
+   const data=await response.json();if(data.error||(!Array.isArray(data.documents)&&data.documents!==undefined))throw new Error('Invalid catalog');
+   docs.push(...(data.documents||[]));token=data.nextPageToken||'';
+   if(token&&seen.has(token))throw new Error('Invalid pagination');seen.add(token);
+  }while(token);
+  products=docs.map(normalize).filter(Boolean).sort((a,b)=>Number(b.available)-Number(a.available)||a.name.localeCompare(b.name,'th'));
+  loaded=true;const ids=new Set(products.filter(p=>p.available).map(p=>p.id));
+  for(const [key,line] of cart)if(!ids.has(line.id))cart.delete(key);
+  if(active!=='all'&&!products.some(p=>p.cat===active))active='all';
+  renderProducts();renderCart();
+ }catch{
+  loaded=false;products=[];cart.clear();renderCart();ui.filters.replaceChildren();ui.menuStatus.textContent='ยังโหลดเมนูออนไลน์ไม่ได้ค่ะ';
+  const box=node('div',undefined,'empty');box.append(node('p','ลองโหลดใหม่ หรือทัก LINE ร้านเพื่อสอบถามสินค้าได้เลยค่ะ'));
+  const retry=node('button','โหลดเมนูใหม่');retry.type='button';retry.addEventListener('click',loadProducts);box.append(retry);ui.grid.replaceChildren(box);
+ }finally{ui.grid.setAttribute('aria-busy','false');}
+}
+function optionSelect(title,values,toLabel=String) {
+ const label=node('label',title),select=node('select');select.setAttribute('aria-label',title);
+ for(const v of values){const opt=node('option',toLabel(v));opt.value=String(v);select.append(opt);}
+ label.append(select);return {label,select};
+}
+function renderFilters(){
+ const filters=[['all','ทั้งหมด'],...CATEGORIES.filter(([key])=>products.some(p=>p.cat===key))];
+ ui.filters.replaceChildren();
+ for(const [key,title] of filters){const b=node('button',title);b.type='button';b.setAttribute('aria-pressed',String(active===key));b.addEventListener('click',()=>{active=key;renderProducts();Array.from(ui.filters.children).find(x=>x.textContent===title)?.focus();});ui.filters.append(b);}
+}
+function renderProducts(){
+ renderFilters();
+ const list=products.filter(p=>active==='all'||p.cat===active);
+ ui.menuStatus.textContent=list.length?NUMBER.format(list.length)+' รายการ · ร้านยืนยันสินค้าก่อนชำระเงิน':'ยังไม่มีรายการสินค้าในหมวดนี้ค่ะ';
+ const cards=[];
+ for(const p of list){
+  const item=node('article',undefined,'product'), unit=p.pack.length?'แพ็ก':'กก.';
+  item.append(node('p',CATEGORIES.find(([k])=>p.cat===k)?.[1]||'อื่น ๆ','tag'),node('h3',p.name));
+  const min=Math.min(...p.prices),max=Math.max(...p.prices);
+  item.append(node('p',(min===max?PRICE.format(min):PRICE.format(min)+'–'+PRICE.format(max))+' / '+unit,'money'));
+  if(!p.available){item.append(node('p','ยังไม่เปิดขาย','subtle'));cards.push(item);continue;}
+  const form=node('form',undefined,'inputs'),price=optionSelect('ราคา / '+unit,p.prices,PRICE.format.bind(PRICE));
+  if(!p.paired)form.append(price.label);
+  const thick=p.thickness.length?optionSelect(p.paired?'ความหนาและราคา':'ความหนา',p.thickness,v=>p.paired?v+' · '+PRICE.format(p.prices[p.thickness.indexOf(v)])+'/'+unit:v):null;if(thick)form.append(thick.label);
+  const pack=p.pack.length?optionSelect('ขนาดแพ็ก',p.pack,packLabel):null;if(pack)form.append(pack.label);
+  const qtyLabel=node('label','จำนวน ('+unit+')'),qty=node('input');qty.type='number';qty.min=p.pack.length?'1':'0.1';qty.max=p.pack.length?'99':'50';qty.step=p.pack.length?'1':'0.1';qty.value='1';qty.inputMode=p.pack.length?'numeric':'decimal';qty.required=true;qtyLabel.append(qty);
+  const button=node('button','เพิ่มลงตะกร้า','primary wide');button.type='submit';form.append(qtyLabel,button);
+  form.addEventListener('submit',e=>{
+   e.preventDefault();if(!loaded||!products.some(x=>x.id===p.id&&x.available)||!form.reportValidity())return;
+   const count=Number(qty.value),selection={id:p.id,name:p.name,price:p.paired?p.prices[p.thickness.indexOf(thick.select.value)]:Number(price.select.value),pack:pack?.select.value||'',thickness:thick?.select.value||'',unit};
+   if(!(count>0&&Number.isFinite(count)&&p.prices.includes(selection.price)))return;
+   const key=JSON.stringify([p.id,selection.price,selection.pack,selection.thickness]), previous=cart.get(key)?.count||0, total=Math.round((previous+count)*100)/100;
+   if(total>Number(qty.max)){ui.cartStatus.textContent='จำนวนรวมเกินขีดจำกัดในเมนู กรุณาทักร้านค่ะ';return;}
+   cart.set(key,{...selection,count:total});renderCart();ui.cartStatus.textContent='เพิ่ม '+p.name+' ลงตะกร้าแล้วค่ะ';
+  });item.append(form);cards.push(item);
+ }
+ if(!cards.length){const box=node('div',undefined,'empty');box.append(node('p','สอบถามรายการที่พร้อมจำหน่ายได้ทาง LINE ร้านค่ะ'));cards.push(box);}
+ ui.grid.replaceChildren(...cards);
+}
+function lineDetail(line){return [line.thickness,line.pack?packLabel(line.pack):'',NUMBER.format(line.count)+' '+line.unit,PRICE.format(line.price)+'/'+line.unit].filter(Boolean).join(' · ');}
+function summary(){
+ const rows=[...cart.values()];
+ const total=rows.reduce((sum,row)=>sum+Math.round(row.price*row.count*100),0)/100;
+ const method=ui.method.selectedOptions[0]?.textContent||'';
+ return ['รายการสั่งซื้อ SRT Halal Butchery',...rows.map((r,i)=>(i+1)+'. '+r.name+' | '+lineDetail(r)+' = '+PRICE.format(r.price*r.count)), 'ยอดสินค้าโดยประมาณ: '+PRICE.format(total)+' (ยังไม่รวมค่าส่ง)','วิธีรับสินค้า: '+method,'รบกวนร้านยืนยันสต็อก น้ำหนักจริง และยอดชำระค่ะ'].join('\n');
+}
+function renderCart(){
+ const lines=[...cart.entries()];
+ ui.empty.hidden=lines.length>0;ui.items.replaceChildren();ui.count.textContent=String(lines.length);ui.jump.textContent=lines.length?'('+lines.length+' รายการ)':'';
+ let satang=0;
+ for(const [key,r] of lines){
+  satang+=Math.round(r.price*r.count*100);
+  const item=node('li'),detail=node('div');detail.append(node('p',r.name),node('p',lineDetail(r),'subtle'));
+  const remove=node('button','ลบ','remove');remove.type='button';remove.setAttribute('aria-label','ลบ '+r.name+' '+lineDetail(r));remove.addEventListener('click',()=>{cart.delete(key);renderCart();ui.cartStatus.textContent='ลบ '+r.name+' แล้วค่ะ';(ui.items.querySelector('button')||ui.method).focus();});
+  item.append(detail,remove);ui.items.append(item);
+ }
+ ui.total.textContent=PRICE.format(satang/100);const enabled=loaded&&lines.length>0;
+ ui.copy.disabled=!enabled;ui.send.setAttribute('aria-disabled',String(!enabled));ui.manual.hidden=true;
+ if(enabled){
+  const url='https://line.me/R/oaMessage/'+LINE_OA+'/?'+encodeURIComponent(summary());
+  if(url.length<=3500)ui.send.href=url;else{ui.send.removeAttribute('href');ui.send.setAttribute('aria-disabled','true');}
+  $('line-help').textContent=url.length<=3500?'ตรวจรายการ แล้วกดส่งในแชตร้านอีกครั้ง':'รายการยาว กรุณาคัดลอกรายการแล้ววางในแชตร้านค่ะ';
+ }else{ui.send.removeAttribute('href');$('line-help').textContent='ตรวจรายการ แล้วกดส่งในแชตร้านอีกครั้ง';}
+}
+$('order-details').addEventListener('submit',e=>e.preventDefault());ui.method.addEventListener('change',renderCart);
+ui.copy.addEventListener('click',async()=>{
+ if(!loaded||!cart.size)return;
+ const message=summary();
+ try{await navigator.clipboard.writeText(message);ui.cartStatus.textContent='คัดลอกแล้ว เปิดแชตร้านแล้ววางข้อความเพื่อส่งได้เลยค่ะ';}
+ catch{ui.manual.hidden=false;ui.manualText.value=message;ui.manualText.focus();ui.manualText.select();ui.cartStatus.textContent='เลือกคัดลอกข้อความด้านบน แล้ววางในแชตร้านค่ะ';}
+});
+renderCart();loadProducts();
+</script>
+</body>
+</html>
